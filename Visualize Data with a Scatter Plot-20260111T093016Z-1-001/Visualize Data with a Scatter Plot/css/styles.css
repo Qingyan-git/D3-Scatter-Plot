@@ -1,0 +1,25 @@
+#title{
+    font-size:xx-large;
+}
+
+#subtitle{
+    font-size:large;
+}
+
+.tick{
+    font-size:small;
+}
+
+#tooltip{
+    position:absolute;
+    background-color:bisque;
+    text-align:center;
+    opacity:0;
+    padding:8px;
+    color:rgb(0, 0, 0);
+    border:1px solid #333;
+    border-radius : 25%;
+    font-size:16px;
+
+}
+
